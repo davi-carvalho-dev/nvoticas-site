@@ -3,3 +3,4 @@ node_modules
 img_ref
 .venv/
 __pycache__/
+.DS_Store
