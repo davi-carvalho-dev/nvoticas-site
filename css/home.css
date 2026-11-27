@@ -53,12 +53,12 @@
 }
 
 .menu a:hover,
-.menu a.active {
+.menu a:focus-visible {
     color: var(--gold-light);
 }
 
 .menu a:hover::after,
-.menu a.active::after {
+.menu a:focus-visible::after {
     transform: scaleX(1);
 }
 

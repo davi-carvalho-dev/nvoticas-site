@@ -1,0 +1,354 @@
+.interior-hero {
+    position: relative;
+    min-height: 580px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    background:
+        radial-gradient(ellipse at 78% 55%, rgb(200 173 115 / 13%), transparent 34%),
+        linear-gradient(110deg, #080808 24%, #12110f 100%);
+}
+
+.interior-hero::after {
+    content: "";
+    position: absolute;
+    right: 12%;
+    bottom: -180px;
+    width: 460px;
+    height: 460px;
+    border: 1px solid rgb(200 173 115 / 18%);
+    border-radius: 50%;
+    box-shadow:
+        0 0 0 44px rgb(200 173 115 / 3%),
+        0 0 0 88px rgb(200 173 115 / 3%);
+}
+
+.interior-hero-content {
+    position: relative;
+    z-index: 1;
+    width: min(1280px, calc(100% - 64px));
+    margin: 92px auto 0;
+}
+
+.interior-hero h1,
+.contact-hero h1 {
+    margin: 22px 0;
+    color: var(--paper);
+    font-family: "Montserrat", sans-serif;
+    font-size: clamp(48px, 7vw, 82px);
+    font-weight: 500;
+    line-height: 1.02;
+    letter-spacing: -0.05em;
+}
+
+.interior-hero h1 em,
+.contact-hero h1 em {
+    color: var(--gold-light);
+    font-style: normal;
+}
+
+.interior-hero-content > p:last-child {
+    max-width: 520px;
+    color: var(--muted);
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.interior-index {
+    position: absolute;
+    right: max(32px, calc((100% - 1280px) / 2));
+    bottom: 42px;
+    color: var(--gold);
+    font-family: "Montserrat", sans-serif;
+    font-size: 10px;
+    letter-spacing: 0.18em;
+}
+
+.visit-section {
+    width: min(1120px, calc(100% - 64px));
+    margin: 0 auto;
+    padding: 88px 0 96px;
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    align-items: center;
+    gap: 72px;
+}
+
+.visit-details h2 {
+    max-width: 430px;
+    margin: 16px 0;
+    color: var(--paper);
+    font-family: "Montserrat", sans-serif;
+    font-size: clamp(32px, 4vw, 48px);
+    font-weight: 500;
+    line-height: 1.12;
+    letter-spacing: -0.04em;
+}
+
+.visit-context {
+    max-width: 420px;
+    margin-bottom: 30px;
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.8;
+}
+
+.visit-item {
+    margin-top: 20px;
+    padding-top: 18px;
+    border-top: 1px solid rgb(255 255 255 / 10%);
+}
+
+.visit-label {
+    color: var(--gold);
+    font-family: "Montserrat", sans-serif;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+}
+
+.visit-item p,
+.visit-item address {
+    margin-top: 8px;
+    color: var(--muted);
+    font-size: 14px;
+    font-style: normal;
+    line-height: 1.8;
+}
+
+.visit-item strong {
+    color: var(--paper);
+    font-weight: 500;
+}
+
+.visit-directions {
+    margin-top: 24px;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--gold-light);
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.visit-directions:hover,
+.visit-directions:focus-visible {
+    color: var(--paper);
+}
+
+.visit-map {
+    min-height: 390px;
+    border: 1px solid rgb(200 173 115 / 30%);
+    background: var(--ink-soft);
+}
+
+.visit-map iframe {
+    width: 100%;
+    height: 390px;
+    display: block;
+    border: 0;
+    filter: none;
+}
+
+.information-intro {
+    width: min(1120px, calc(100% - 64px));
+    margin: 0 auto;
+    padding: 112px 0;
+    display: grid;
+    grid-template-columns: 1fr 0.8fr;
+    gap: 100px;
+    align-items: start;
+}
+
+.information-intro h2,
+.information-cta h2 {
+    margin-top: 16px;
+    color: var(--paper);
+    font-family: "Montserrat", sans-serif;
+    font-size: clamp(34px, 4vw, 52px);
+    font-weight: 500;
+    line-height: 1.15;
+    letter-spacing: -0.04em;
+}
+
+.information-copy {
+    padding-top: 24px;
+}
+
+.information-copy p {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 1.9;
+}
+
+.information-copy p + p {
+    margin-top: 18px;
+}
+
+.information-values {
+    width: min(1280px, calc(100% - 64px));
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    border-top: 1px solid rgb(200 173 115 / 22%);
+    border-bottom: 1px solid rgb(200 173 115 / 22%);
+}
+
+.information-card {
+    min-height: 245px;
+    padding: 32px;
+}
+
+.information-card + .information-card {
+    border-left: 1px solid rgb(200 173 115 / 18%);
+}
+
+.information-card > span {
+    color: var(--gold);
+    font-family: "Montserrat", sans-serif;
+    font-size: 11px;
+}
+
+.information-card h3 {
+    margin: 32px 0 12px;
+    color: var(--paper);
+    font-family: "Montserrat", sans-serif;
+    font-size: 22px;
+    font-weight: 500;
+}
+
+.information-card p {
+    max-width: 300px;
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.information-cta {
+    width: min(1120px, calc(100% - 64px));
+    margin: 0 auto;
+    padding: 100px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 32px;
+}
+
+.information-cta .hero-button {
+    margin-top: 0;
+}
+
+@media (max-width: 900px) {
+    .interior-hero-content,
+    .information-values {
+        width: min(100% - 40px, 1280px);
+    }
+
+    .visit-section,
+    .information-intro,
+    .information-cta {
+        width: min(100% - 40px, 1120px);
+    }
+
+    .visit-section {
+        grid-template-columns: 0.9fr 1.1fr;
+        gap: 36px;
+    }
+
+    .visit-map,
+    .visit-map iframe {
+        min-height: 340px;
+        height: 340px;
+    }
+
+    .information-intro {
+        grid-template-columns: 1fr 1fr;
+        gap: 40px;
+    }
+}
+
+@media (max-width: 600px) {
+    .interior-hero {
+        min-height: 620px;
+    }
+
+    .interior-hero-content,
+    .information-values {
+        width: calc(100% - 32px);
+    }
+
+    .visit-section,
+    .information-intro,
+    .information-cta {
+        width: calc(100% - 32px);
+    }
+
+    .interior-hero-content {
+        margin-top: 70px;
+    }
+
+    .interior-hero h1,
+    .contact-hero h1 {
+        font-size: clamp(42px, 12vw, 58px);
+    }
+
+    .interior-hero-content > p:last-child {
+        font-size: 14px;
+    }
+
+    .visit-section {
+        padding: 72px 0;
+        grid-template-columns: 1fr;
+        gap: 34px;
+    }
+
+    .visit-details h2 {
+        font-size: 38px;
+    }
+
+    .visit-context {
+        margin-bottom: 24px;
+        font-size: 13px;
+    }
+
+    .visit-map,
+    .visit-map iframe {
+        min-height: 300px;
+        height: 300px;
+    }
+
+    .information-intro {
+        padding: 76px 0;
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .information-copy {
+        padding-top: 12px;
+    }
+
+    .information-values {
+        grid-template-columns: 1fr;
+    }
+
+    .information-card {
+        min-height: auto;
+        padding: 26px 8px;
+    }
+
+    .information-card + .information-card {
+        border-top: 1px solid rgb(200 173 115 / 18%);
+        border-left: 0;
+    }
+
+    .information-card h3 {
+        margin-top: 18px;
+    }
+
+    .information-cta {
+        padding: 76px 0;
+        align-items: flex-start;
+        flex-direction: column;
+    }
+}
