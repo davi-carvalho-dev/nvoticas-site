@@ -200,8 +200,12 @@
 
 .product-container {
     width: min(1280px, calc(100% - 64px));
-    margin-inline: auto;
-    padding: 150px 0 112px;
+    margin: 120px auto 84px;
+    padding: 40px;
+    border: 1px solid rgb(200 173 115 / 20%);
+    background:
+        linear-gradient(145deg, rgb(200 173 115 / 5%), transparent 48%),
+        var(--ink-soft);
 }
 
 .product-container .section-heading h1 {
@@ -241,6 +245,10 @@
     display: grid;
     grid-template-columns: 1.35fr 1fr 1fr;
     gap: 16px;
+}
+
+.collections .products-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
 }
 
 .product-container .products-grid {
@@ -327,9 +335,51 @@
 }
 
 .product-card.featured {
-    background:
-        linear-gradient(145deg, rgb(200 173 115 / 14%), transparent 48%),
-        var(--ink-soft);
+    background-color: var(--ink-soft);
+    background-position: center, center;
+    background-size: cover, contain;
+    background-repeat: no-repeat;
+}
+
+.collections .product-card.featured {
+    grid-column: auto;
+    min-height: 0;
+    aspect-ratio: 2.8 / 1;
+}
+
+.product-card.featured.tokai-card {
+    background-image:
+        linear-gradient(90deg, rgb(8 8 8 / 82%) 0%, rgb(8 8 8 / 48%) 52%, rgb(8 8 8 / 10%) 100%),
+        url("../img/oculos/armacao-colorida-tokai-azul.webp");
+}
+
+.product-card.featured.infantil-card {
+    background-image:
+        linear-gradient(90deg, rgb(8 8 8 / 82%) 0%, rgb(8 8 8 / 48%) 52%, rgb(8 8 8 / 10%) 100%),
+        url("../img/oculos/infantil-graduada-rosa.webp");
+}
+
+.product-card.featured.panther-card {
+    background-image:
+        linear-gradient(90deg, rgb(8 8 8 / 82%) 0%, rgb(8 8 8 / 48%) 52%, rgb(8 8 8 / 10%) 100%),
+        url("../img/oculos/panther-polarizado-azul.webp");
+}
+
+.product-card.featured::before {
+    display: none;
+}
+
+.collections .product-card.featured .card-number {
+    padding: 14px 18px;
+}
+
+.collections .product-card.featured .card-copy {
+    padding: 16px 18px;
+}
+
+.collections .product-card.featured .card-copy h3 {
+    margin: 0 0 8px;
+    font-size: clamp(20px, 2vw, 26px);
 }
 
 .product-card:hover {
@@ -415,6 +465,10 @@
         width: min(100% - 40px, 1280px);
     }
 
+    .product-container {
+        padding: 32px;
+    }
+
     .header-shell {
         height: 78px;
     }
@@ -455,8 +509,18 @@
         grid-template-columns: 1fr 1fr;
     }
 
-    .product-card.featured {
+    .product-container .products-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .collections .products-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .collections .product-card:last-child {
         grid-column: 1 / -1;
+        justify-self: center;
+        width: calc(50% - 8px);
     }
 }
 
@@ -537,7 +601,9 @@
     }
 
     .product-container {
-        padding: 112px 0 84px;
+        margin-top: 100px;
+        margin-bottom: 64px;
+        padding: 24px 18px;
     }
 
     .section-heading {
@@ -554,13 +620,35 @@
         grid-template-columns: 1fr;
     }
 
+    .product-container .products-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .collections .products-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .collections .product-card:last-child {
+        grid-column: auto;
+        width: 100%;
+    }
+
     .products-cards-copy {
         min-height: 0;
         padding: 20px;
     }
 
-    .product-card.featured {
-        grid-column: auto;
+    .collections .product-card.featured .card-number {
+        padding: 8px 12px;
+    }
+
+    .collections .product-card.featured .card-copy {
+        padding: 10px 12px;
+    }
+
+    .collections .product-card.featured .card-copy h3 {
+        margin: 0 0 6px;
+        font-size: 20px;
     }
 
     .product-card {
