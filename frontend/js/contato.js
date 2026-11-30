@@ -2,6 +2,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const form = document.querySelector('.contact-form');
   if (!form) return;
 
+  const submitId = form.querySelector('id')
   const submitBtn = form.querySelector('.contact-submit');
   const originalBtnHTML = submitBtn.innerHTML;
 
