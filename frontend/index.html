@@ -15,33 +15,11 @@
     <link rel="icon" href="./img/favicon.png" type="image/png">
     <link rel="stylesheet" href="./css/main.css">
     <link rel="stylesheet" href="./css/home.css">
+    <link rel="stylesheet" href="./css/products.css">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Montserrat:wght@500;600&display=swap" rel="stylesheet">
-
-   <!-- Tag do Google (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18596001728"></script>
-    <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'AW-18596001728');
-    </script>
-
-    <!-- Meta Pixel Code (Instagram / Facebook Ads) -->
-    <script>
-    !function(f,b,e,v,n,t,s)
-    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-    n.queue=[];t=b.createElement(e);t.async=!0;
-    t.src=v;s=b.getElementsByTagName(e)[0];
-    s.parentNode.insertBefore(t,s)}(window, document,'script',
-    'https://connect.facebook.net/en_US/fbevents.js');
-    fbq('init', 'SEU_PIXEL_ID_AQUI');
-    fbq('track', 'PageView');
-    </script>
 
     <!-- Módulo central de métricas -->
     <script src="./js/tracking.js" defer></script>
@@ -56,8 +34,6 @@
             </div>
             <nav aria-label="Navegação principal">
                 <ul class="menu">
-                    <li><a href="./index.html">Home</a></li>
-                    <li><a href="./pages/lentes.html">Lentes</a></li>
                     <li><a href="./pages/informacoes.html">Informações</a></li>
                     <li><a class="nav-contact" href="./pages/contato.html">Contato</a></li>
                 </ul>
@@ -90,38 +66,22 @@
             </div>
         </section>
 
-        <section class="collections" aria-labelledby="collections-title">
-            <div class="section-heading">
-                <div>
-                    <p class="eyebrow">Seleção NV</p>
-                    <h2 id="collections-title">Fique por dentro</h2>
-                </div>
-                <p>Detalhes que transformam um acessório em expressão.</p>
-            </div>
-
+        <section class="products-container">
             <div class="products-grid">
-                <a class="product-card featured tokai-card" href="./pages/tokai.html">
-                    <div class="card-number">01</div>
-                    <div class="card-copy">
-                        <h3>Tokai 1.76</h3>
-                        <span>Ver coleção ↗</span>
-                    </div>
+                <a href="/frontend/pages/tokai.html" class="product-card">
+                    <img src="/frontend/img/oculos/tokai-filtro-azul-feminino-preto-de-frente.webp" alt="imagem da lente tokai 1.76">
+                    <h2>Tokai 1.76</h2>
+                    <p>Lentes Tokai,indicadas para quem tem grau alto e quer lentes mais finas e leves do que as convencionais.</p>
                 </a>
-
-                <a class="product-card featured infantil-card" href="./pages/infantil.html">
-                    <div class="card-number">02</div>
-                    <div class="card-copy">
-                        <h3>Intanftil</h3>
-                        <span>Ver coleção ↗</span>
-                    </div>
+                <a href="/frontend/pages/infantil.html" class="product-card">
+                    <img src="/frontend/img/oculos/infantil-flexivel-com-grau-preto-e-vermelho.webp" alt="armação infantil">
+                    <h2>Infantil</h2>
+                    <p>Armação flexível e resistente: hastes que dobram sem quebrar, ideais para crianças ativas.</p>
                 </a>
-
-                <a class="product-card featured panther-card" href="./pages/panther.html">
-                    <div class="card-number">03</div>
-                    <div class="card-copy">
-                        <h3>Panther</h3>
-                        <span>Ver coleção ↗</span>
-                    </div>
+                <a href="/pagefrontends/panther.html" class="product-card">
+                    <img src="/frontend/img/oculos/oculos-de-sol-panther-lente-polarizada-cinza-escuro.webp" alt="imagem da armação panther">
+                    <h2>Panther</h2>
+                    <p>É ideal para dirigir, pescar, praticar esportes ao ar livre ou passear com conforto, proteção e estilo para o dia a dia.</p>
                 </a>
             </div>
         </section>

@@ -11,6 +11,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Montserrat:wght@500;600&display=swap" rel="stylesheet">
+   
+    <!-- Módulo central de métricas -->
+    <script src="../js/tracking.js" defer></script>
     <title>Óculos Panther | Nv Óticas</title>
 </head>
 <body>
@@ -42,7 +45,13 @@
                 <p>Explore a coleção Panther e suas opções de cores e lentes polarizadas.</p>
             </div>
 
-            <div class="products-grid">
+            <nav class="collection-island is-entering" aria-label="Navegação entre coleções">
+                <a href="./tokai.html">Tokai</a>
+                <a href="./infantil.html">Infantil</a>
+                <a href="./panther.html" aria-current="page">Panther</a>
+            </nav>
+
+            <div class="products-grid" data-collection="panther">
                 <article class="products-cards">
                     <div class="products-cards-image">
                         <img src="../img/oculos/panther-cores-variadas.webp" alt="Óculos Panther em diferentes cores" loading="lazy" decoding="async">
@@ -55,9 +64,10 @@
 
                 <article class="products-cards">
                     <div class="products-cards-image">
-                        <img src="../img/oculos/panther-polarizado-amarelo.webp" alt="Óculos Panther polarizado com lentes amarelas" loading="lazy" decoding="async">
+                        <img src="../img/oculos/oculos-de-sol-panther-flexivel-lente-espelhada-polarizada-amarelo.webp" alt="Óculos Panther polarizado com lentes amarelas" loading="lazy" decoding="async">
                     </div>
                     <div class="products-cards-copy">
+
                         <h2>Panther Polarizado | Amarelo</h2>
                         <p>Armação Panther com lentes polarizadas amarelas.</p>
                     </div>
@@ -65,7 +75,7 @@
 
                 <article class="products-cards">
                     <div class="products-cards-image">
-                        <img src="../img/oculos/panther-polarizado-azul-celeste.webp" alt="Óculos Panther polarizado com lentes azul-celeste" loading="lazy" decoding="async">
+                        <img src="../img/oculos/oculos-de-sol-panther-flexivel-lente-espelhada-polarizada-azul-celeste.webp" alt="Óculos Panther polarizado com lentes azul-celeste" loading="lazy" decoding="async">
                     </div>
                     <div class="products-cards-copy">
                         <h2>Panther Polarizado | Azul-celeste</h2>
@@ -75,7 +85,7 @@
 
                 <article class="products-cards">
                     <div class="products-cards-image">
-                        <img src="../img/oculos/panther-polarizado-azul.webp" alt="Óculos Panther polarizado com lentes azuis" loading="lazy" decoding="async">
+                        <img src="../img/oculos/oculos-de-sol-panther-flexivel-lente-espelhada-polarizada-azul.webp" alt="Óculos Panther polarizado com lentes azuis" loading="lazy" decoding="async">
                     </div>
                     <div class="products-cards-copy">
                         <h2>Panther Polarizado | Azul</h2>
@@ -85,7 +95,7 @@
 
                 <article class="products-cards">
                     <div class="products-cards-image">
-                        <img src="../img/oculos/panther-polarizado-cinza.webp" alt="Óculos Panther polarizado com lentes cinza" loading="lazy" decoding="async">
+                        <img src="../img/oculos/oculos-de-sol-panther-lente-polarizada-cinza-escuro.webp" alt="Óculos Panther polarizado com lentes cinza" loading="lazy" decoding="async">
                     </div>
                     <div class="products-cards-copy">
                         <h2>Panther Polarizado | Cinza</h2>
@@ -95,7 +105,7 @@
 
                 <article class="products-cards">
                     <div class="products-cards-image">
-                        <img src="../img/oculos/panther-polarizado-roxo.webp" alt="Óculos Panther polarizado com lentes roxas" loading="lazy" decoding="async">
+                        <img src="../img/oculos/oculos-de-sol-panther-flexivel-lente-espelhada-polarizada-roxo.webp" alt="Óculos Panther polarizado com lentes roxas" loading="lazy" decoding="async">
                     </div>
                     <div class="products-cards-copy">
                         <h2>Panther Polarizado | Roxo</h2>
@@ -105,7 +115,7 @@
 
                 <article class="products-cards">
                     <div class="products-cards-image">
-                        <img src="../img/oculos/panther-polarizado-verde.webp" alt="Óculos Panther polarizado com lentes verdes" loading="lazy" decoding="async">
+                        <img src="../img/oculos/oculos-de-sol-panther-flexivel-lente-espelhada-polarizada-verde.webp" alt="Óculos Panther polarizado com lentes verdes" loading="lazy" decoding="async">
                     </div>
                     <div class="products-cards-copy">
                         <h2>Panther Polarizado | Verde</h2>
@@ -115,7 +125,7 @@
 
                 <article class="products-cards">
                     <div class="products-cards-image">
-                        <img src="../img/oculos/panther-polarizado-vermelho.webp" alt="Óculos Panther polarizado com lentes vermelhas" loading="lazy" decoding="async">
+                        <img src="../img/oculos/oculos-de-sol-panther-flexivel-lente-espelhada-polarizada-vermelho.webp" alt="Óculos Panther polarizado com lentes vermelhas" loading="lazy" decoding="async">
                     </div>
                     <div class="products-cards-copy">
                         <h2>Panther Polarizado | Vermelho</h2>
@@ -136,5 +146,6 @@
             <a href="./contato.html">Fale conosco</a>
         </div>
     </footer>
+<script src="../js/product-catalog.js" defer></script>
 </body>
 </html>

@@ -11,6 +11,9 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Montserrat:wght@500;600&display=swap" rel="stylesheet">
+    
+    <!-- Módulo central de métricas -->
+    <script src="../js/tracking.js" defer></script>
     <title>Armações Tokai | Nv Óticas</title>
 </head>
 <body>
@@ -42,7 +45,13 @@
                 <p>Explore diferentes estilos, cores e modelos da coleção Tokai.</p>
             </div>
 
-            <div class="products-grid">
+            <nav class="collection-island is-entering" aria-label="Navegação entre coleções">
+                <a href="./tokai.html" aria-current="page">Tokai</a>
+                <a href="./infantil.html">Infantil</a>
+                <a href="./panther.html">Panther</a>
+            </nav>
+
+            <div class="products-grid" data-collection="tokai">
                 <article class="products-cards">
                     <div class="products-cards-image">
                         <img src="../img/oculos/armacao-colorida-tokai-azul.webp" alt="Armação Tokai colorida azul" loading="lazy" decoding="async">
@@ -196,5 +205,6 @@
             <a href="./contato.html">Fale conosco</a>
         </div>
     </footer>
+<script src="../js/product-catalog.js" defer></script>
 </body>
 </html>
