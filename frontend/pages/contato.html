@@ -20,44 +20,28 @@
     <!-- Tag do Google (gtag.js) -->
     <script async src="https://www.googletagmanager.com/gtag/js?id=AW-18596001728"></script>
     <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    gtag('config', 'AW-18596001728');
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'AW-18596001728');
     </script>
 
     <!-- Event snippet for [CONTATO] - Whatsapp conversion page
     In your html page, add the snippet and call gtag_report_conversion when someone clicks on the chosen link or button. -->
     <script>
-    function gtag_report_conversion(url) {
-    var callback = function () {
-        if (typeof(url) != 'undefined') {
-        window.location = url;
+        function gtag_report_conversion(url) {
+        var callback = function () {
+            if (typeof(url) != 'undefined') {
+            window.location = url;
+            }
+        };
+        gtag('event', 'conversion', {
+            'send_to': 'AW-18596001728/oU4vCKSI3cAdEMDvoaNF',
+            'event_callback': callback
+        });
+        return false;
         }
-    };
-    gtag('event', 'conversion', {
-        'send_to': 'AW-18596001728/oU4vCKSI3cAdEMDvoaNF',
-        'event_callback': callback
-    });
-    return false;
-    }
     </script>
-
-
-    <!-- Meta Pixel Code (Instagram / Facebook Ads) -->
-    <script>
-    !function(f,b,e,v,n,t,s)
-    {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-    n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-    if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-    n.queue=[];t=b.createElement(e);t.async=!0;
-    t.src=v;s=b.getElementsByTagName(e)[0];
-    s.parentNode.insertBefore(t,s)}(window, document,'script',
-    'https://connect.facebook.net/en_US/fbevents.js');
-    fbq('init', 'SEU_PIXEL_ID_AQUI');
-    fbq('track', 'PageView');
-    </script>
-
     <!-- Módulo central de métricas -->
     <script src="../js/tracking.js" defer></script>
 </head>
