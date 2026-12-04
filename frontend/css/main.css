@@ -6,12 +6,74 @@
 }
 
 :root {
-    --ink: #080808;
-    --ink-soft: #101010;
-    --gold: #c8ad73;
-    --gold-light: #dec99a;
-    --paper: #f2efe8;
-    --muted: #aaa79f;
+    color-scheme: dark;
+
+    --ink-rgb: 8 8 8;
+    --ink-soft-rgb: 16 16 16;
+    --ink-warm-rgb: 18 17 15;
+    --black-rgb: 5 5 5;
+    --white-rgb: 255 255 255;
+    --gold-rgb: 200 173 115;
+    --gold-light-rgb: 222 201 154;
+    --paper-rgb: 242 239 232;
+    --muted-rgb: 170 167 159;
+
+    --ink: rgb(var(--ink-rgb));
+    --ink-soft: rgb(var(--ink-soft-rgb));
+    --gold: rgb(var(--gold-rgb));
+    --gold-light: rgb(var(--gold-light-rgb));
+    --paper: rgb(var(--paper-rgb));
+    --muted: rgb(var(--muted-rgb));
+    --white-03: rgb(var(--white-rgb) / 3%);
+    --white-08: rgb(var(--white-rgb) / 8%);
+    --white-10: rgb(var(--white-rgb) / 10%);
+    --white-14: rgb(var(--white-rgb) / 14%);
+    --white-30: rgb(var(--white-rgb) / 30%);
+    --paper-60: rgb(var(--paper-rgb) / 60%);
+    --paper-70: rgb(var(--paper-rgb) / 70%);
+    --paper-72: rgb(var(--paper-rgb) / 72%);
+    --black-08: rgb(var(--black-rgb) / 8%);
+    --black-10: rgb(var(--black-rgb) / 10%);
+    --black-12: rgb(var(--black-rgb) / 12%);
+    --black-22: rgb(var(--black-rgb) / 22%);
+    --black-32: rgb(var(--black-rgb) / 32%);
+    --black-48: rgb(var(--black-rgb) / 48%);
+    --black-58: rgb(var(--black-rgb) / 58%);
+    --black-64: rgb(var(--black-rgb) / 64%);
+    --black-72: rgb(var(--black-rgb) / 72%);
+    --black-82: rgb(var(--black-rgb) / 82%);
+    --black-88: rgb(var(--black-rgb) / 88%);
+    --black-92: rgb(var(--black-rgb) / 92%);
+    --gold-02: rgb(var(--gold-rgb) / 2%);
+    --gold-03: rgb(var(--gold-rgb) / 3%);
+    --gold-05: rgb(var(--gold-rgb) / 5%);
+    --gold-08: rgb(var(--gold-rgb) / 8%);
+    --gold-12: rgb(var(--gold-rgb) / 12%);
+    --gold-13: rgb(var(--gold-rgb) / 13%);
+    --gold-16: rgb(var(--gold-rgb) / 16%);
+    --gold-18: rgb(var(--gold-rgb) / 18%);
+    --gold-20: rgb(var(--gold-rgb) / 20%);
+    --gold-22: rgb(var(--gold-rgb) / 22%);
+    --gold-24: rgb(var(--gold-rgb) / 24%);
+    --gold-30: rgb(var(--gold-rgb) / 30%);
+    --gold-42: rgb(var(--gold-rgb) / 42%);
+    --gold-48: rgb(var(--gold-rgb) / 48%);
+    --gold-55: rgb(var(--gold-rgb) / 55%);
+    --gold-65: rgb(var(--gold-rgb) / 65%);
+    --gold-70: rgb(var(--gold-rgb) / 70%);
+
+    --duration-fast: 180ms;
+    --duration-medium: 260ms;
+    --duration-slow: 300ms;
+    --duration-spring: 420ms;
+    --ease-standard: ease;
+    --ease-spring: cubic-bezier(0.32, 0.72, 0, 1);
+    --transition-fast: var(--duration-fast) var(--ease-standard);
+    --transition-medium: var(--duration-medium) var(--ease-standard);
+    --blur-glass: 18px;
+    --radius-card: 2px;
+    --radius-pill: 999px;
+    --shadow-glow: 0 0 28px rgb(var(--gold-rgb) / 18%);
 }
 
 html {

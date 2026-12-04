@@ -5,8 +5,8 @@
     align-items: center;
     overflow: hidden;
     background:
-        radial-gradient(ellipse at 78% 55%, rgb(200 173 115 / 13%), transparent 34%),
-        linear-gradient(110deg, #080808 24%, #12110f 100%);
+        radial-gradient(ellipse at 78% 55%, var(--gold-13), transparent 34%),
+        linear-gradient(110deg, var(--ink) 24%, rgb(var(--ink-warm-rgb)) 100%);
 }
 
 .interior-hero::after {
@@ -16,11 +16,11 @@
     bottom: -180px;
     width: 460px;
     height: 460px;
-    border: 1px solid rgb(200 173 115 / 18%);
+    border: 1px solid var(--gold-18);
     border-radius: 50%;
     box-shadow:
-        0 0 0 44px rgb(200 173 115 / 3%),
-        0 0 0 88px rgb(200 173 115 / 3%);
+        0 0 0 44px var(--gold-03),
+        0 0 0 88px var(--gold-03);
 }
 
 .interior-hero-content {
@@ -96,7 +96,7 @@
 .visit-item {
     margin-top: 20px;
     padding-top: 18px;
-    border-top: 1px solid rgb(255 255 255 / 10%);
+    border-top: 1px solid var(--white-10);
 }
 
 .visit-label {
@@ -139,7 +139,7 @@
 
 .visit-map {
     min-height: 390px;
-    border: 1px solid rgb(200 173 115 / 30%);
+    border: 1px solid var(--gold-30);
     background: var(--ink-soft);
 }
 
@@ -191,8 +191,8 @@
     margin: 0 auto;
     display: grid;
     grid-template-columns: repeat(3, 1fr);
-    border-top: 1px solid rgb(200 173 115 / 22%);
-    border-bottom: 1px solid rgb(200 173 115 / 22%);
+    border-top: 1px solid var(--gold-22);
+    border-bottom: 1px solid var(--gold-22);
 }
 
 .information-card {
@@ -201,7 +201,7 @@
 }
 
 .information-card + .information-card {
-    border-left: 1px solid rgb(200 173 115 / 18%);
+    border-left: 1px solid var(--gold-18);
 }
 
 .information-card > span {
@@ -338,7 +338,7 @@
     }
 
     .information-card + .information-card {
-        border-top: 1px solid rgb(200 173 115 / 18%);
+        border-top: 1px solid var(--gold-18);
         border-left: 0;
     }
 
