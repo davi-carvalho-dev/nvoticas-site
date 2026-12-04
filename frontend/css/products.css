@@ -1,0 +1,92 @@
+.products-container {
+    width: min(1198px, calc(100% - 64px));
+    margin: 0 auto;
+    padding: 80px 0 112px;
+}
+
+.products-container .products-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.products-container .product-card {
+    min-width: 0;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    border: 1px solid var(--gold-16);
+    color: var(--paper);
+    background: var(--ink-soft);
+    transition: transform var(--transition-medium), border-color var(--transition-medium);
+}
+
+.products-container .product-card:hover {
+    border-color: var(--gold-48);
+    transform: translateY(-4px);
+}
+
+.products-container .product-card:focus-visible {
+    outline: 2px solid var(--gold);
+    outline-offset: 4px;
+}
+
+.products-container .product-card img {
+    width: 100%;
+    aspect-ratio: 3 / 2;
+    object-fit: contain;
+    background: var(--paper);
+}
+
+.products-container .product-card h2 {
+    margin: 20px 20px 0;
+    color: var(--paper);
+    font-family: "Montserrat", sans-serif;
+    font-size: 22px;
+    font-weight: 500;
+}
+
+.products-container .product-card p {
+    margin: 8px 20px 20px;
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 1.7;
+}
+
+@media (max-width: 900px) {
+    .products-container {
+        width: min(100% - 40px, 1198px);
+    }
+
+    .products-container .products-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .products-container .product-card:last-child {
+        grid-column: 1 / -1;
+        justify-self: center;
+        width: calc(50% - 8px);
+    }
+}
+
+@media (max-width: 600px) {
+    .products-container {
+        width: calc(100% - 32px);
+        padding: 64px 0 80px;
+    }
+
+    .products-container .products-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .products-container .product-card:last-child {
+        grid-column: auto;
+        width: 100%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .products-container .product-card {
+        transition: none;
+    }
+}
