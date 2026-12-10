@@ -1,5 +1,7 @@
 .env
 node_modules
+frontend/.next/
+*.tsbuildinfo
 img_ref
 .venv/
 __pycache__/
