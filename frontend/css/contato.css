@@ -156,6 +156,26 @@
     background: var(--gold-light);
 }
 
+.contact-submit:disabled {
+    cursor: wait;
+    opacity: 0.65;
+}
+
+.form-feedback {
+    min-height: 20px;
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.form-feedback[data-state="success"] {
+    color: var(--gold-light);
+}
+
+.form-feedback[data-state="error"] {
+    color: #ffb4a9;
+}
+
 .contact-option {
     min-height: 82px;
     padding: 16px 0;
