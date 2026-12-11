@@ -47,7 +47,9 @@ export default function ProductCollectionView({
   const [isEntering, setIsEntering] = useState(true);
   const [isLeaving, setIsLeaving] = useState(false);
   const [pendingPath, setPendingPath] = useState<string | null>(null);
+  const [activeGroupId, setActiveGroupId] = useState<string | null>(null);
   const [selectedProduct, setSelectedProduct] = useState<ProductVariant | null>(null);
+  const availableGroups = collection.groups.filter((group) => group.variants.length > 0);
 
   useEffect(() => {
     if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
@@ -65,6 +67,10 @@ export default function ProductCollectionView({
       window.cancelAnimationFrame(secondFrame);
     };
   }, []);
+
+  useEffect(() => {
+    setActiveGroupId(null);
+  }, [collection.id]);
 
   useEffect(() => {
     if (!pendingPath) return;
@@ -173,11 +179,30 @@ export default function ProductCollectionView({
         ))}
       </nav>
 
-      <div className="products-grid">
-        {collection.groups.map((group) => {
-          if (!group.variants.length) return null;
+      <nav className="product-group-filters" aria-label={`Filtros de ${collection.title}`}>
+        <button
+          type="button"
+          aria-pressed={activeGroupId === null}
+          onClick={() => setActiveGroupId(null)}
+        >
+          Todos
+        </button>
+        {availableGroups.map((group) => (
+          <button
+            key={group.id}
+            type="button"
+            aria-pressed={activeGroupId === group.id}
+            onClick={() => setActiveGroupId(group.id)}
+          >
+            {group.shortcut}
+          </button>
+        ))}
+      </nav>
 
-          return (
+      <div className="products-grid">
+        {availableGroups
+          .filter((group) => activeGroupId === null || group.id === activeGroupId)
+          .map((group) => (
             <section
               className="product-group"
               id={`${collection.id}-${group.id}`}
@@ -221,8 +246,7 @@ export default function ProductCollectionView({
                 ))}
               </div>
             </section>
-          );
-        })}
+          ))}
       </div>
 
       <dialog
