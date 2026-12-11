@@ -5,7 +5,6 @@ const nextConfig: NextConfig = {
     return [
       { source: "/index.html", destination: "/" },
       { source: "/frontend/index.html", destination: "/" },
-      { source: "/pages/colecoes.html", destination: "/pages/colecoes" },
       { source: "/pages/contato.html", destination: "/pages/contato" },
       { source: "/pages/infantil.html", destination: "/pages/infantil" },
       { source: "/pages/informacoes.html", destination: "/pages/informacoes" },
